@@ -11,5 +11,6 @@ int main()
         s2[i]=s1[i];
         i++;
     }
+    s2[i]='\0';
     printf("%s", s2);
 }
