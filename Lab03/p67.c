@@ -21,7 +21,7 @@ int main()
     for(int i=0;i<n;i++)
     {
         printf("Enter array element: ");
-        scanf("%d", a[i]);
+        scanf("%d", &a[i]);
     }
     max(a,n);
 }
